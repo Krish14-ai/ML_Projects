@@ -378,7 +378,7 @@ python train.py
 
 ## ADFA-LD Dataset
 
-https://research.unsw.edu.au/projects/adfa-ids-datasets
+[https://research.unsw.edu.au/projects/adfa-ids-dataset](https://www.kaggle.com/datasets/yianqaq/adfa-ld?utm_source=chatgpt.com)s
 
 ---
 
